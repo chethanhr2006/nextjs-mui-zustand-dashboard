@@ -33,10 +33,6 @@ npm install
 npm run dev
 ```
 
-Open `http://localhost:3000`.
-
-For local development, `.env.local` includes a development-only `NEXTAUTH_SECRET` and `NEXTAUTH_URL`. Use a unique secret before deploying.
-
 ## Scripts
 
 ```bash
@@ -49,4 +45,4 @@ npm run lint
 
 Completed: authentication, route protection, users list/detail, products list/detail, Zustand async state, list caching, responsive MUI UI, and performance-minded memoization/hooks.
 
-Pending: creating and pushing a public GitHub repository requires access to the target GitHub account and remote setup.
+
